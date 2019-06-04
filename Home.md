@@ -17,6 +17,9 @@ E para rodar:
 
 Basta então, acessar 127.0.0.1:8000 no browser.
 
+***
+# Informações
+
 O tema do trabalho é de um jogo interativo de carros, em que o usuário pode mover um carro em diferentes direções em uma pista, podendo alternar a câmera entre duas visões.
 
 Controles:
