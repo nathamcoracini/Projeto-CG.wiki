@@ -21,7 +21,9 @@ Basta então, acessar 127.0.0.1:8000 no browser.
 # Informações
 
 O tema do trabalho é de um jogo interativo de carros, em que o usuário pode mover um carro em diferentes direções em uma pista, podendo alternar a câmera entre duas visões.
+
 Uma visão é a visão do motorista (1ª pessoa) e outra é a visão macro da cena (3ª pessoa).
+
 A visão em 1ª pessoa acompanha o movimento do carro.
 
 Controles:
