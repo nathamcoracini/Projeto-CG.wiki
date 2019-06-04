@@ -21,9 +21,11 @@ Basta então, acessar 127.0.0.1:8000 no browser.
 # Informações
 
 O tema do trabalho é de um jogo interativo de carros, em que o usuário pode mover um carro em diferentes direções em uma pista, podendo alternar a câmera entre duas visões.
+Uma visão é a visão do motorista (1ª pessoa) e outra é a visão macro da cena (3ª pessoa).
+A visão em 1ª pessoa acompanha o movimento do carro.
 
 Controles:
-As teclas W e A movimentam o carro na pista.
+As teclas W e A movimentam o carro na pista e movimentam também a câmera 1 que acompanha o carro.
 As teclas 1 e 2 alternam a câmera.
 
 Na implementação do ThreeJS, cada objeto 3D criado possui uma própria matriz de transformação, e a cena uma matriz própria de visualização também.
