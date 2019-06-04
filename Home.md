@@ -27,7 +27,7 @@ Uma visão é a visão do motorista (1ª pessoa) e outra é a visão macro da ce
 A visão em 1ª pessoa acompanha o movimento do carro.
 
 Controles:
-As teclas W e A movimentam o carro na pista e movimentam também a câmera 1 que acompanha o carro.
+As teclas W e S movimentam o carro na pista e movimentam também a câmera 1 que acompanha o carro.
 As teclas 1 e 2 alternam a câmera.
 
 Na implementação do ThreeJS, cada objeto 3D criado possui uma própria matriz de transformação, e a cena uma matriz própria de visualização também.
